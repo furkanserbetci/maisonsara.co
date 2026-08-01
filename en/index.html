@@ -4,11 +4,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Maison Sara | Baby &amp; Kids Store in Kahramanmaraş — Clothing, Toys</title>
-  <meta name="description" content="Baby and kids clothing, toys, shoes and accessories in Kahramanmaraş. Gap, Djeco, Melissa &amp; Doug, BIBS and the world's beloved brands under one roof at Maison Sara.">
+  <meta name="description" content="Baby and kids clothing, toys, shoes and accessories in Kahramanmaraş. Gap, Djeco, Melissa &amp; Doug and BIBS under one roof at Maison Sara.">
   <meta name="robots" content="index, follow">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="theme-color" content="#F4F0E5">
-  <script>document.documentElement.classList.add("js");</script>
+  <meta name="color-scheme" content="light">
+  <script>
+    document.documentElement.classList.add("js");
+    // main.js yüklenemezse .reveal içeriği kalıcı gizli kalmasın
+    setTimeout(function () {
+      if (!window.__msReady) document.documentElement.classList.remove("js");
+    }, 2500);
+  </script>
 
   <link rel="canonical" href="https://maisonsara.com.tr/en/">
   <link rel="alternate" hreflang="tr" href="https://maisonsara.com.tr/">
@@ -28,6 +35,11 @@
   <meta property="og:locale:alternate" content="tr_TR">
   <meta name="twitter:card" content="summary_large_image">
 
+  <!-- LCP: hero görselini stylesheet'i beklemeden çekmeye başla -->
+  <link rel="preload" as="image" type="image/webp"
+        imagesrcset="../img/hero-800.webp 800w, ../img/hero-1600.webp 1600w, ../img/hero-2400.webp 2400w"
+        imagesizes="(max-width: 767px) 100vw, 55vw" fetchpriority="high">
+
   <link rel="icon" href="../favicon.ico" sizes="48x48">
   <link rel="icon" type="image/png" href="../favicon.png" sizes="48x48">
   <link rel="apple-touch-icon" href="../apple-touch-icon.png">
@@ -35,13 +47,52 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://maisonsara.com.tr/#organization",
+        "name": "Maison Sara",
+        "url": "https://maisonsara.com.tr/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://maisonsara.com.tr/img/logo.png",
+          "width": 760,
+          "height": 529
+        },
+        "sameAs": ["https://www.instagram.com/maisonsara.kids/"],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+905325534633",
+          "email": "destek@maisonsara.co",
+          "contactType": "customer service",
+          "areaServed": "TR",
+          "availableLanguage": ["Turkish", "English"]
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://maisonsara.com.tr/#website",
+        "url": "https://maisonsara.com.tr/",
+        "name": "Maison Sara",
+        "inLanguage": ["tr-TR", "en-US"],
+        "publisher": { "@id": "https://maisonsara.com.tr/#organization" }
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
     "@type": ["Store", "LocalBusiness"],
+    "@id": "https://maisonsara.com.tr/#store",
+    "parentOrganization": { "@id": "https://maisonsara.com.tr/#organization" },
     "name": "Maison Sara",
     "slogan": "for little moments",
     "description": "Baby and kids clothing, toy, shoe and accessory store in Kahramanmaraş. The world's beloved brands under one roof.",
     "image": "https://maisonsara.com.tr/img/og-image.jpg",
     "logo": "https://maisonsara.com.tr/img/logo.png",
-    "url": "https://maisonsara.com.tr/en/",
+    "url": "https://maisonsara.com.tr/",
     "sameAs": ["https://www.instagram.com/maisonsara.kids/"],
     "email": "destek@maisonsara.co",
     "telephone": "+905325534633",
@@ -139,6 +190,7 @@
         <a href="#collections">Collections</a>
         <a href="#brands">Brands</a>
         <a href="#gift-consulting">Gifts</a>
+        <a href="../rehber/" lang="tr" hreflang="tr">Guides (TR)</a>
         <a href="#visit">Visit</a>
         <a class="lang-switch" href="../" lang="tr" hreflang="tr">TR</a>
       </nav>
@@ -170,7 +222,7 @@
                srcset="../img/hero-800.jpg 800w, ../img/hero-1600.jpg 1600w, ../img/hero-2400.jpg 2400w"
                sizes="(max-width: 767px) 100vw, 55vw"
                alt="The pastel-toned interior of the Maison Sara store"
-               width="1600" height="900" fetchpriority="high">
+               width="1600" height="675" fetchpriority="high">
         </picture>
       </div>
     </section>
@@ -275,6 +327,7 @@
             <h3>Where comfort meets elegance.</h3>
             <p>Crafted from natural fabrics with fine workmanship and timeless design, our clothing collections are made for children to move freely.</p>
             <p>With pieces selected for everyday wear, special occasions and changing seasons, you can create looks that are both stylish and comfortable.</p>
+            <a class="collection-link" href="../cocuk-giyim/" hreflang="tr">Explore the Clothing Collection (TR)</a>
           </div>
         </div>
       </div>
@@ -329,7 +382,7 @@
           <span class="eyebrow">Our Brands</span>
           <h2 class="section-title">The World&rsquo;s Beloved Children&rsquo;s Brands</h2>
         </div>
-        <ul class="brand-grid reveal">
+        <ul class="brand-grid reveal" aria-label="Brands available in store">
           <li><img src="../img/markalar/gap.svg" alt="Gap logo" width="300" height="300" loading="lazy" decoding="async"></li>
           <li><img src="../img/markalar/mini-melissa.png" alt="Mini Melissa logo" width="600" height="301" loading="lazy" decoding="async"></li>
           <li><img src="../img/markalar/le-petit-mico.jpg" alt="Le Petit Mico logo" width="1200" height="968" loading="lazy" decoding="async"></li>
@@ -410,17 +463,17 @@
 
           <div class="visit-item">
             <span class="label">Phone</span>
-            <p><a href="tel:+905325534633" style="text-decoration:none">+90 532 553 46 33</a></p>
+            <p><a href="tel:+905325534633">+90 532 553 46 33</a></p>
           </div>
 
           <div class="visit-item">
             <span class="label">Instagram</span>
-            <p><a href="https://www.instagram.com/maisonsara.kids/" target="_blank" rel="noopener" style="text-decoration:none">@maisonsara.kids</a></p>
+            <p><a href="https://www.instagram.com/maisonsara.kids/" target="_blank" rel="noopener">@maisonsara.kids</a></p>
           </div>
 
           <div class="visit-item">
             <span class="label">E-mail</span>
-            <p><a href="mailto:destek@maisonsara.co" style="text-decoration:none">destek@maisonsara.co</a></p>
+            <p><a href="mailto:destek@maisonsara.co">destek@maisonsara.co</a></p>
           </div>
 
           <div class="visit-cta">
@@ -460,7 +513,9 @@
       <a href="#about">About</a>
       <a href="#collections">Collections</a>
       <a href="#brands">Brands</a>
+      <a href="../rehber/" lang="tr" hreflang="tr">Guides (TR)</a>
       <a href="#visit">Visit</a>
+      <a href="../gizlilik/" lang="tr" hreflang="tr">Privacy &amp; KVKK (TR)</a>
     </nav>
     <p class="footer-copy">© 2026 Maison Sara. All rights reserved.</p>
   </footer>

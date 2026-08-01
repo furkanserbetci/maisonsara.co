@@ -8,9 +8,18 @@
   <meta name="robots" content="index, follow">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="theme-color" content="#F4F0E5">
-  <script>document.documentElement.classList.add("js");</script>
+  <meta name="color-scheme" content="light">
+  <script>
+    document.documentElement.classList.add("js");
+    // main.js yüklenemezse .reveal içeriği kalıcı gizli kalmasın
+    setTimeout(function () {
+      if (!window.__msReady) document.documentElement.classList.remove("js");
+    }, 2500);
+  </script>
 
   <link rel="canonical" href="https://maisonsara.com.tr/rehber/yenidogan-hediye-rehberi/">
+  <link rel="alternate" hreflang="tr" href="https://maisonsara.com.tr/rehber/yenidogan-hediye-rehberi/">
+  <link rel="alternate" hreflang="x-default" href="https://maisonsara.com.tr/rehber/yenidogan-hediye-rehberi/">
 
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Maison Sara">
@@ -37,11 +46,14 @@
     "datePublished": "2026-07-21",
     "dateModified": "2026-07-21",
     "inLanguage": "tr",
-    "author": { "@type": "Organization", "name": "Maison Sara", "url": "https://maisonsara.com.tr/" },
+    "author": { "@id": "https://maisonsara.com.tr/#organization" },
     "publisher": {
       "@type": "Organization",
+      "@id": "https://maisonsara.com.tr/#organization",
       "name": "Maison Sara",
-      "logo": { "@type": "ImageObject", "url": "https://maisonsara.com.tr/img/logo.png" }
+      "url": "https://maisonsara.com.tr/",
+      "logo": { "@type": "ImageObject", "url": "https://maisonsara.com.tr/img/logo.png", "width": 760, "height": 529 },
+      "sameAs": ["https://www.instagram.com/maisonsara.kids/"]
     },
     "mainEntityOfPage": { "@type": "WebPage", "@id": "https://maisonsara.com.tr/rehber/yenidogan-hediye-rehberi/" }
   }
@@ -55,6 +67,39 @@
       { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://maisonsara.com.tr/" },
       { "@type": "ListItem", "position": 2, "name": "Rehber", "item": "https://maisonsara.com.tr/rehber/" },
       { "@type": "ListItem", "position": 3, "name": "Yenidoğan Hediye Rehberi", "item": "https://maisonsara.com.tr/rehber/yenidogan-hediye-rehberi/" }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Kıyafet alacaksam hangi beden?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yenidoğan bedeni çok kısa giyildiği için genellikle 3–6 ay bedeni en güvenli seçimdir. Bebeğin doğacağı tarihi öğrenip o bedene denk gelecek mevsimi düşünerek seçim yaparsanız isabet oranı belirgin şekilde artar."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "İkizler için ne önerirsiniz?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Aynı hediyenin iki farklı renk/desen varyantı hem pratiktir hem de her bebeğin \"kendi\" eşyası olur. Müslin setleri, zıbınlar ve isimlikli ürünler ikizlerde özellikle sevilir; isim işlemesi karışıklığı da önler."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Hediye paketi yapıyor musunuz?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Evet; mağazamızdaki tüm hediyeleri özenle paketliyoruz. Dilerseniz WhatsApp üzerinden hediye danışmanlığı hizmetimizle seçimi birlikte yapar, paketinizi teslim almanız için hazır ederiz."
+        }
+      }
     ]
   }
   </script>
@@ -86,8 +131,9 @@
         <a href="/#koleksiyonlar">Koleksiyonlar</a>
         <a href="/#markalar">Markalarımız</a>
         <a href="/#hediye-danismanligi">Hediye</a>
-        <a href="/rehber/">Rehber</a>
+        <a href="/rehber/" aria-current="true">Rehber</a>
         <a href="/#ziyaret">Ziyaret</a>
+        <a class="lang-switch" href="/en/" lang="en" hreflang="en">EN</a>
       </nav>
     </div>
   </header>
@@ -97,7 +143,7 @@
     <section class="page-hero">
       <div class="container">
         <nav class="breadcrumb" aria-label="Sayfa konumu">
-          <a href="/">Ana Sayfa</a> <span>·</span> <a href="/rehber/">Rehber</a> <span>·</span> <span>Yenidoğan Hediyesi</span>
+          <a href="/">Ana Sayfa</a> <span aria-hidden="true">·</span> <a href="/rehber/">Rehber</a> <span aria-hidden="true">·</span> <span>Yenidoğan Hediyesi</span>
         </nav>
         <span class="eyebrow">Rehber</span>
         <h1>Yenidoğan Hediye Rehberi: Ailenin Gerçekten Kullanacağı Seçimler</h1>
@@ -249,6 +295,7 @@
       <a href="/oyuncak/">Oyuncak</a>
       <a href="/rehber/">Rehber</a>
       <a href="/#ziyaret">Ziyaret</a>
+      <a href="/gizlilik/">Gizlilik &amp; KVKK</a>
     </nav>
     <p class="footer-copy">© 2026 Maison Sara. Tüm hakları saklıdır.</p>
   </footer>

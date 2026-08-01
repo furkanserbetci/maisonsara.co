@@ -8,18 +8,28 @@
   <meta name="robots" content="index, follow">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="theme-color" content="#F4F0E5">
-  <script>document.documentElement.classList.add("js");</script>
+  <meta name="color-scheme" content="light">
+  <script>
+    document.documentElement.classList.add("js");
+    // main.js yüklenemezse .reveal içeriği kalıcı gizli kalmasın
+    setTimeout(function () {
+      if (!window.__msReady) document.documentElement.classList.remove("js");
+    }, 2500);
+  </script>
 
   <link rel="canonical" href="https://maisonsara.com.tr/rehber/ahsap-oyuncak-neden-degerli/">
+  <link rel="alternate" hreflang="tr" href="https://maisonsara.com.tr/rehber/ahsap-oyuncak-neden-degerli/">
+  <link rel="alternate" hreflang="x-default" href="https://maisonsara.com.tr/rehber/ahsap-oyuncak-neden-degerli/">
 
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Maison Sara">
   <meta property="og:title" content="Ahşap Oyuncak Neden Değerli? Az Oyuncak, Çok Oyun">
   <meta property="og:description" content="Açık uçlu oyun, dayanıklılık ve güvenlik: ahşap oyuncağın kalıcı değeri üzerine bir rehber.">
   <meta property="og:url" content="https://maisonsara.com.tr/rehber/ahsap-oyuncak-neden-degerli/">
-  <meta property="og:image" content="https://maisonsara.com.tr/img/toys-1600.jpg">
-  <meta property="og:image:width" content="1600">
-  <meta property="og:image:height" content="2133">
+  <meta property="og:image" content="https://maisonsara.com.tr/img/rehber/oyuncak-duvari-1200.jpg">
+  <meta property="og:image:alt" content="Maison Sara mağazasındaki ahşap ve eğitici oyuncak duvarı">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="900">
   <meta property="og:locale" content="tr_TR">
   <meta name="twitter:card" content="summary_large_image">
 
@@ -33,15 +43,18 @@
     "@type": "Article",
     "headline": "Ahşap Oyuncak Neden Değerli? Az Oyuncak, Çok Oyun",
     "description": "Ahşap oyuncak neden nesiller boyu dayanır? Açık uçlu oyun, gelişime katkı, güvenlik ve bakım önerileriyle 'az oyuncak, çok oyun' rehberi.",
-    "image": "https://maisonsara.com.tr/img/toys-1600.jpg",
+    "image": "https://maisonsara.com.tr/img/rehber/oyuncak-duvari-1200.jpg",
     "datePublished": "2026-07-21",
     "dateModified": "2026-07-21",
     "inLanguage": "tr",
-    "author": { "@type": "Organization", "name": "Maison Sara", "url": "https://maisonsara.com.tr/" },
+    "author": { "@id": "https://maisonsara.com.tr/#organization" },
     "publisher": {
       "@type": "Organization",
+      "@id": "https://maisonsara.com.tr/#organization",
       "name": "Maison Sara",
-      "logo": { "@type": "ImageObject", "url": "https://maisonsara.com.tr/img/logo.png" }
+      "url": "https://maisonsara.com.tr/",
+      "logo": { "@type": "ImageObject", "url": "https://maisonsara.com.tr/img/logo.png", "width": 760, "height": 529 },
+      "sameAs": ["https://www.instagram.com/maisonsara.kids/"]
     },
     "mainEntityOfPage": { "@type": "WebPage", "@id": "https://maisonsara.com.tr/rehber/ahsap-oyuncak-neden-degerli/" }
   }
@@ -55,6 +68,39 @@
       { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://maisonsara.com.tr/" },
       { "@type": "ListItem", "position": 2, "name": "Rehber", "item": "https://maisonsara.com.tr/rehber/" },
       { "@type": "ListItem", "position": 3, "name": "Ahşap Oyuncak Neden Değerli?", "item": "https://maisonsara.com.tr/rehber/ahsap-oyuncak-neden-degerli/" }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Plastik her zaman kötü mü?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Hayır. İyi üretilmiş, güvenlik standartlarına uygun plastik oyuncaklar da oyun hayatının parçasıdır; önemli olan malzemeden çok tasarımın çocuğa ne kadar alan bıraktığıdır. Biz dengeyi şöyle kuruyoruz: günlük oyunun omurgası sade ve açık uçlu oyuncaklardan olsun, gerisi keyifli birer ek."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Hangi yaşta başlanır?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "İlk aylardan itibaren: ahşap çıngıraklar ve tutma halkalarıyla başlayıp yaşla birlikte bloklara, çekçeklere ve yapbozlara geçilebilir. Her üründe üreticinin yaş önerisini dikkate almak yeterli."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Boyası güvenli mi, nasıl anlarım?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ambalajda CE ve EN 71 ibarelerini arayın; su bazlı/toksik olmayan boya bilgisi genellikle belirtilir. Yüzeyi kontrol edin: keskin koku, yapışkanlık ya da kolay dökülen boya uyarı işaretidir. Emin olamadığınız ürünü bize sorabilirsiniz; raflarımızdaki tüm oyuncaklar bu kontrollerden geçer."
+        }
+      }
     ]
   }
   </script>
@@ -86,8 +132,9 @@
         <a href="/#koleksiyonlar">Koleksiyonlar</a>
         <a href="/#markalar">Markalarımız</a>
         <a href="/#hediye-danismanligi">Hediye</a>
-        <a href="/rehber/">Rehber</a>
+        <a href="/rehber/" aria-current="true">Rehber</a>
         <a href="/#ziyaret">Ziyaret</a>
+        <a class="lang-switch" href="/en/" lang="en" hreflang="en">EN</a>
       </nav>
     </div>
   </header>
@@ -97,7 +144,7 @@
     <section class="page-hero">
       <div class="container">
         <nav class="breadcrumb" aria-label="Sayfa konumu">
-          <a href="/">Ana Sayfa</a> <span>·</span> <a href="/rehber/">Rehber</a> <span>·</span> <span>Ahşap Oyuncak</span>
+          <a href="/">Ana Sayfa</a> <span aria-hidden="true">·</span> <a href="/rehber/">Rehber</a> <span aria-hidden="true">·</span> <span>Ahşap Oyuncak</span>
         </nav>
         <span class="eyebrow">Rehber</span>
         <h1>Ahşap Oyuncak Neden Değerli? Az Oyuncak, Çok Oyun</h1>
@@ -236,6 +283,7 @@
       <a href="/oyuncak/">Oyuncak</a>
       <a href="/rehber/">Rehber</a>
       <a href="/#ziyaret">Ziyaret</a>
+      <a href="/gizlilik/">Gizlilik &amp; KVKK</a>
     </nav>
     <p class="footer-copy">© 2026 Maison Sara. Tüm hakları saklıdır.</p>
   </footer>
